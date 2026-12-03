@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "website": "Pettenderly",
+  "target": "https://pettenderly.com/",
+  "branch": "report-2026-11-17",
+  "active_csv": "supplemental-free-2026-11-16.csv",
+  "previous_daily": "2026-12-02.md",
+  "previous_day_new": 0,
+  "today_new": 0,
+  "goal": 20,
+  "gap": 20,
+  "global_unique_source_keys": 707,
+  "active_total_rows": 371,
+  "standard_gate": "FAIL: no unprocessed candidate remains; coverage only, not goal completion",
+  "retry_deferred_gate": "PASS; 98 deferred rows eligible for exact-key recheck",
+  "retry_next_source_key": "supplemental-free-2026-11-16.csv::shareyourstartup.com::shareyourstartup.com",
+  "retry_next_after_logged_checks": "supplemental-free-2026-11-16.csv::amplibee.com::amplibee.com; unchanged Google OAuth 400 from Nov 20, do not repeat the same request",
+  "completed_actions": [
+    "Reconciled local and remote branch head 560d2e37f2a4e3a68fdb181c803d9423f66d9ca8; preserved untracked PDF preview",
+    "Re-read local task guide, project AGENTS, submission skill, product profile, progress ledger, and Dec 2 daily log",
+    "Restored ShareYourStartup's official free form from original CSV after dedup; populated only approved public facts and support contact; optional marketing remained unchecked",
+    "Current Cloudflare checkbox is visible; current Windows tool requires action-time CAPTCHA and final-submit confirmation. Left free form open; not solved, not submitted, 0 count",
+    "ToolGPT official public tools directory search for Pettenderly returned no result; this does not resolve the historical unconfirmed submit and no resend was made"
+  ],
+  "active_csv_handled_rows": 371,
+  "active_csv_unprocessed_rows": 0,
+  "active_csv_deferred_rows": 98,
+  "next_cursor": "EXHAUSTED (coverage only)",
+  "browser_pages": [
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::shareyourstartup.com::shareyourstartup.com",
+      "url": "https://shareyourstartup.com/submit.html",
+      "state": "free form populated; waiting at visible Cloudflare human-verification checkbox and current tool confirmation"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::toolgpt.co::toolgpt.co",
+      "url": "https://www.toolgpt.co/tools",
+      "state": "closed after read-only exact-name search returned no result; historical submission remains unconfirmed"
+    }
+  ],
+  "new_submissions": 0,
+  "receipt_count": 0,
+  "tool_required_confirmation": "Pending one immediate confirmation for the currently visible ShareYourStartup Cloudflare checkbox and one free submit action",
+  "remaining_rows_after_logged_checks": 96,
+  "push_status": "pending"
+}

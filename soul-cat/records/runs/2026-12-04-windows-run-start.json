@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "website": "Pettenderly",
+  "target": "https://pettenderly.com/",
+  "branch": "report-2026-11-17",
+  "start_head": "744521245199daa794ad90652656d68b2f287057",
+  "synced_head": "744521245199daa794ad90652656d68b2f287057",
+  "active_csv": "supplemental-free-2026-11-16.csv",
+  "previous_daily": "2026-12-03.md",
+  "previous_day_new": 0,
+  "today_new": 0,
+  "goal": 20,
+  "gap": 20,
+  "global_unique_source_keys": 707,
+  "historical_counted_rows": 157,
+  "active_total_rows": 371,
+  "standard_gate": "FAIL: no unprocessed candidate remains; coverage only, not goal completion",
+  "retry_deferred_gate": "PASS; 98 deferred rows, first key is ShareYourStartup; after 9 exact-key checks, deferred view is 282 handled / 89 remaining",
+  "retry_next_source_key": "supplemental-free-2026-11-16.csv::shareyourstartup.com::shareyourstartup.com",
+  "retry_next_after_today": "supplemental-free-2026-11-16.csv::hao.logosc.cn::logosc.cn (existing browser-security-warning; not opened or bypassed)",
+  "completed_actions": [
+    "Read current task guide, repo AGENTS, backlink skill, product profile, progress ledger, Dec 3 log; fetched origin and confirmed branch head 744521245199daa794ad90652656d68b2f287057",
+    "Reverified ShareYourStartup exact URL; saved form remains populated, the free Post button remains disabled, and page now explicitly says the verification widget could not load. Did not change VPN/adblock/security configuration or click CAPTCHA/submit; left the existing action-time confirmation request pending without repeating it",
+    "Visible Gmail session account verified as liu827274@gmail.com; searched after 2026-11-19 for the six historical unconfirmed sender domains ToolGPT, FindAITools, LBB AI, Mogudh, AIG123 and IAHunt; no matching messages",
+    "ToolGPT's official public search result from Dec 3 remains no matching listing; it does not prove the prior submission failed, so no resubmission",
+    "Amplibee official homepage no longer offers a product submission link; the original official free-launch URL now shows Page not found. Did not repeat the historic Google 400 OAuth request",
+    "Watcha homepage current 发布→发布产品 route shows 请先登录; did not use a new phone, WeChat identity, or account"
+  ],
+  "active_csv_handled_rows": 371,
+  "active_csv_unprocessed_rows": 0,
+  "active_csv_deferred_rows": 98,
+  "retry_checked_today": 9,
+  "retry_remaining_after_today": 89,
+  "next_cursor": "EXHAUSTED (coverage only)",
+  "blocked_or_pending": [
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::shareyourstartup.com::shareyourstartup.com",
+      "url": "https://shareyourstartup.com/submit.html",
+      "state": "verification widget failed to load; prior action-time confirmation was not answered; no attempt or submission this turn"
+    },
+    {
+      "source_keys": [
+        "supplemental-free-2026-11-16.csv::toolgpt.co::toolgpt.co",
+        "supplemental-free-2026-11-16.csv::findaitools.net::findaitools.net",
+        "supplemental-free-2026-11-16.csv::lbbai.com::lbbai.com",
+        "supplemental-free-2026-11-16.csv::mogudh.com::mogudh.com",
+        "supplemental-free-2026-11-16.csv::aig123.com::aig123.com",
+        "supplemental-free-2026-11-16.csv::iahunt.com::iahunt.com"
+      ],
+      "state": "no matching task email found after Nov 19; no resend because earlier single attempts remain unconfirmed"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::amplibee.com::amplibee.com",
+      "url": "https://amplibee.com/launch-your-product",
+      "state": "official prior free-launch route now Page not found; homepage is an unrelated agent-running SaaS with no listing route; no OAuth retry"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::watcha.cn::watcha.cn",
+      "url": "https://watcha.cn/",
+      "state": "publish-product requires login; current task has no authorized WeChat or mainland-China phone session"
+    }
+  ],
+  "new_submissions": 0,
+  "receipt_count": 0,
+  "push_status": "pending"
+}

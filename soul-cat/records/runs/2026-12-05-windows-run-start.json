@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "website": "Pettenderly",
+  "target": "https://pettenderly.com/",
+  "branch": "report-2026-11-17",
+  "start_head": "9eacb22727c80d148b230d182b7cd285f871c73e",
+  "synced_head": "9eacb22727c80d148b230d182b7cd285f871c73e",
+  "active_csv": "supplemental-free-2026-11-16.csv",
+  "previous_daily": "2026-12-04.md",
+  "previous_day_new": 0,
+  "today_new": 0,
+  "goal": 20,
+  "gap": 20,
+  "global_unique_source_keys": 707,
+  "historical_counted_rows": 157,
+  "active_total_rows": 371,
+  "standard_gate": "FAIL: no unprocessed candidate remains; coverage only, not goal completion",
+  "retry_deferred_gate": "FAIL/EXHAUSTED: all 98 deferred candidates were reviewed; no next key remains (this is not goal completion)",
+  "retry_next_source_key": "EXHAUSTED",
+  "retry_checked_today": 98,
+  "retry_remaining_after_today": 0,
+  "completed_actions": [
+    "Read Windows task guide, repository AGENTS, backlink skill, Pettenderly product profile, active CSV, global progress ledger and Dec 4 report; fetched origin and confirmed branch head 9eacb22727c80d148b230d182b7cd285f871c73e",
+    "Audited global duplicates and daily counters: active CSV 371/371 covered, historical counted rows remain separate, Dec 5 starts at 0/20",
+    "Opened the existing official ShareYourStartup task tab read-only; exact URL and saved public form still match the previously authorized free listing. The Cloudflare widget still says verification could not load and submit remains disabled; no settings changed and no submission made",
+    "Reconciled and recorded all 98 deferred retry outcomes for this CSV, including read-only public receipt checks and specific unrecovered blockers; no repeat submissions.",
+    "Confirmed 0/20 new receipts today: public 0, pending 0, accepted 0, scheduled 0; no historical counts carried forward.",
+    "Checked Welcome.AI official submit/auth pages; signup requires legal name and password, sign-in offers email/password only; no account/credential action.",
+    "Checked LBB AI public search with a short brand query; no listing appeared; historical submission remains unconfirmed and was not resent.",
+    "Closed task-owned LBB and Welcome diagnostic pages, retained ShareYourStartup CAPTCHA checkpoint, and left unrelated APIMart/Google tabs untouched."
+  ],
+  "active_csv_handled_rows": 371,
+  "active_csv_unprocessed_rows": 0,
+  "active_csv_deferred_rows": 73,
+  "next_cursor": "EXHAUSTED (coverage only; daily goal unmet)",
+  "blocked_or_pending": [
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::shareyourstartup.com::shareyourstartup.com",
+      "url": "https://shareyourstartup.com/",
+      "state": "deferred",
+      "status": "captcha",
+      "evidence_url": "https://shareyourstartup.com/submit.html"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::toolgpt.co::toolgpt.co",
+      "url": "https://www.toolgpt.co/",
+      "state": "deferred",
+      "status": "unconfirmed",
+      "evidence_url": "https://www.toolgpt.co/tools"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::watcha.cn::watcha.cn",
+      "url": "https://watcha.cn/",
+      "state": "deferred",
+      "status": "login-required",
+      "evidence_url": "https://watcha.cn/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::hao.logosc.cn::logosc.cn",
+      "url": "https://hao.logosc.cn/p/4460",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://hao.logosc.cn/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::openstartup.tm::openstartup.tm",
+      "url": "https://openstartup.tm/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://openstartup.tm/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::bbb.org::bbb.org",
+      "url": "https://bbb.org/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://www.bbb.org/get-listed"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::hayoai.com::hayoai.com",
+      "url": "https://www.hayoai.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://www.hayoai.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::findaitools.net::findaitools.net",
+      "url": "https://findaitools.net/",
+      "state": "deferred",
+      "status": "unconfirmed",
+      "evidence_url": "https://findaitools.net/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::ziniao.ai::ziniao.ai",
+      "url": "https://www.ziniao.ai/submit",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://www.ziniao.ai/submit"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::lbbai.com::lbbai.com",
+      "url": "https://lbbai.com/",
+      "state": "deferred",
+      "status": "unconfirmed",
+      "evidence_url": "https://lbbai.com/?post_type=sites&s=soulpaw"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::dailybaileyai.com::dailybaileyai.com",
+      "url": "https://dailybaileyai.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::phpcms9.com::phpcms9.com",
+      "url": "https://www.phpcms9.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::theseobacklink.com::theseobacklink.com",
+      "url": "https://www.theseobacklink.com/",
+      "state": "deferred",
+      "status": "server-error-submission-unconfirmed",
+      "evidence_url": "https://www.theseobacklink.com/submit-link"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::gooddesign.tools::gooddesign.tools",
+      "url": "https://www.gooddesign.tools/",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://www.gooddesign.tools/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::m3elem.com::m3elem.com",
+      "url": "https://m3elem.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::app.kit.com::kit.com",
+      "url": "https://app.kit.com/",
+      "state": "deferred",
+      "status": "human-verification-required",
+      "evidence_url": "https://app.kit.com/users/signup?plan=1k"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::slant.co::slant.co",
+      "url": "https://slant.co/",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://www.slant.co/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::producthub.com::producthub.com",
+      "url": "https://producthub.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::patreon.com::patreon.com",
+      "url": "https://patreon.com/",
+      "state": "deferred",
+      "status": "legal-identity-required",
+      "evidence_url": "https://www.patreon.com/Pettenderly/posts/choosing-photos-175795491"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::welcome.ai::welcome.ai",
+      "url": "https://welcome.ai/",
+      "state": "deferred",
+      "status": "existing-credential-unavailable",
+      "evidence_url": "https://www.welcome.ai/auth"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::ahhhhfs.com::ahhhhfs.com",
+      "url": "https://ahhhhfs.com/",
+      "state": "deferred",
+      "status": "login-required",
+      "evidence_url": "https://ahhhhfs.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::smtoai.com::smtoai.com",
+      "url": "https://smtoai.com/",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://smtoai.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::jyshare.com::jyshare.com",
+      "url": "https://jyshare.com/",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://jyshare.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::mogudh.com::mogudh.com",
+      "url": "https://mogudh.com/",
+      "state": "deferred",
+      "status": "unconfirmed",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::productradar.ru::productradar.ru",
+      "url": "https://productradar.ru/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://productradar.ru/o-proekte/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::band.us::band.us",
+      "url": "https://band.us/",
+      "state": "deferred",
+      "status": "identity-and-registration-required",
+      "evidence_url": "https://auth.band.us/email_sign_up"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::sublov.com::sublov.com",
+      "url": "https://sublov.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::shipyardhq.dev::shipyardhq.dev",
+      "url": "https://shipyardhq.dev/",
+      "state": "deferred",
+      "status": "legal-confirmation-required",
+      "evidence_url": "https://shipyardhq.dev/legal/terms"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::fc2.com::fc2.com",
+      "url": "https://fc2.com/",
+      "state": "deferred",
+      "status": "registration-checkpoint",
+      "evidence_url": "https://blog.fc2.com/en/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::aig123.com::aig123.com",
+      "url": "https://aig123.com/",
+      "state": "deferred",
+      "status": "unconfirmed",
+      "evidence_url": "https://www.aig123.com/?post_type=sites&s=Pettenderly"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::nytimes.com::nytimes.com",
+      "url": "https://nytimes.com/",
+      "state": "deferred",
+      "status": "browser-security-policy",
+      "evidence_url": "https://www.nytimes.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::163.com::163.com",
+      "url": "https://163.com/",
+      "state": "deferred",
+      "status": "browser-security-policy",
+      "evidence_url": "https://www.163.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::usatoday.com::usatoday.com",
+      "url": "https://usatoday.com/",
+      "state": "deferred",
+      "status": "browser-security-policy",
+      "evidence_url": "https://www.usatoday.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::iahunt.com::iahunt.com",
+      "url": "https://iahunt.com/",
+      "state": "deferred",
+      "status": "unconfirmed",
+      "evidence_url": "https://www.iahunt.com/en"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::topapps.ai::topapps.ai",
+      "url": "https://topapps.ai/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://topapps.ai/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::aidirectory.org::aidirectory.org",
+      "url": "https://www.aidirectory.org/user-submit/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://www.aidirectory.org/user-submit/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::hatena.ne.jp::hatena.ne.jp",
+      "url": "https://hatena.ne.jp/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://help.hatenablog.com/entry/commercial-guidelines"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::connectively.com::connectively.com",
+      "url": "https://connectively.com/",
+      "state": "deferred",
+      "status": "automation-tool-failure",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::aiagentlink.ai::aiagentlink.ai",
+      "url": "https://aiagentlink.ai/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::airdrop.krain.ai::krain.ai",
+      "url": "https://airdrop.krain.ai/",
+      "state": "deferred",
+      "status": "legal-eligibility-checkpoint",
+      "evidence_url": "https://airdrop.krain.ai/legal/terms"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::canadawebdir.com::canadawebdir.com",
+      "url": "https://www.canadawebdir.com/",
+      "state": "deferred",
+      "status": "legal-confirmation-required",
+      "evidence_url": "https://www.canadawebdir.com/rules.php"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::news.ycombinator.com::ycombinator.com",
+      "url": "https://news.ycombinator.com/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://news.ycombinator.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::insanelycooltools.com::insanelycooltools.com",
+      "url": "https://www.insanelycooltools.com/submit",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::ai-kit.cn::ai-kit.cn",
+      "url": "https://ai-kit.cn/",
+      "state": "deferred",
+      "status": "contact-required",
+      "evidence_url": "https://ai-kit.cn/about-us"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::blogarama.com::blogarama.com",
+      "url": "https://blogarama.com/",
+      "state": "deferred",
+      "status": "navigation-failure",
+      "evidence_url": "https://www.blogarama.com/add-a-site/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::aimojo.pro::aimojo.pro",
+      "url": "https://aimojo.pro/",
+      "state": "deferred",
+      "status": "browser-security-policy",
+      "evidence_url": "https://aimojo.pro/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::advertise.aitoptools.com::aitoptools.com",
+      "url": "https://advertise.aitoptools.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::topal.tools::topal.tools",
+      "url": "https://topal.tools/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::servicelist.io::servicelist.io",
+      "url": "https://servicelist.io/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://servicelist.io/list-your-service"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::funfun.tools::funfun.tools",
+      "url": "https://www.funfun.tools/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://www.funfun.tools/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::toolspedia.ai::toolspedia.ai",
+      "url": "https://toolspedia.ai/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::trendaitools.com::trendaitools.com",
+      "url": "https://trendaitools.com/",
+      "state": "deferred",
+      "status": "identity-required",
+      "evidence_url": "https://trendaitools.com/basic-listing/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::hiaix.cn::hiaix.cn",
+      "url": "https://www.hiaix.cn/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::vidu-studio.com::vidu-studio.com",
+      "url": "https://vidu-studio.com/",
+      "state": "deferred",
+      "status": "existing-credential-unavailable",
+      "evidence_url": "https://vidu-studio.com/submit-a-tool/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::artai.tools::artai.tools",
+      "url": "https://artai.tools/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::ybx.com::ybx.com",
+      "url": "https://ybx.com/",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://ybx.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::tools4.us::tools4.us",
+      "url": "https://tools4.us/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::allaboutai.com::allaboutai.com",
+      "url": "https://allaboutai.com/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://www.wordpress-1619263-6386384.cloudwaysapps.com/media-kit/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::zumvu.com::zumvu.com",
+      "url": "https://zumvu.com/",
+      "state": "deferred",
+      "status": "registration-required",
+      "evidence_url": "https://zumvu.com/signup.zvx"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::ainavnav.com::ainavnav.com",
+      "url": "https://ainavnav.com/dashboard/submit-nav",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::ainavpro.com::ainavpro.com",
+      "url": "https://www.ainavpro.com/contribute",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://www.ainavpro.com/contribute"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::today.tools::today.tools",
+      "url": "https://today.tools/submit",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": "https://today.tools/submit"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::nuoniphp.cn::nuoniphp.cn",
+      "url": "https://www.nuoniphp.cn/",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::my.ai.se::ai.se",
+      "url": "https://my.ai.se/",
+      "state": "deferred",
+      "status": "registration-required",
+      "evidence_url": "https://my.ai.se/register"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::toolroad.ai::toolroad.ai",
+      "url": "https://toolroad.ai/submit",
+      "state": "deferred",
+      "status": "unavailable",
+      "evidence_url": ""
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::w2solo.com::w2solo.com",
+      "url": "https://w2solo.com/topics/new",
+      "state": "deferred",
+      "status": "registration-required",
+      "evidence_url": "https://w2solo.com/account/sign_up"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::trustmrr.com::trustmrr.com",
+      "url": "https://trustmrr.com/",
+      "state": "deferred",
+      "status": "credential-required",
+      "evidence_url": "https://trustmrr.com/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::naya.com.np::naya.com.np",
+      "url": "https://naya.com.np/",
+      "state": "deferred",
+      "status": "existing-credential-unavailable",
+      "evidence_url": "https://naya.com.np/login"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::startupeurope.net::startupeurope.net",
+      "url": "https://startupeurope.net/",
+      "state": "deferred",
+      "status": "registration-required",
+      "evidence_url": "https://startupeurope.net/users/join.php"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::blogs.rufox.ru::rufox.ru",
+      "url": "https://blogs.rufox.ru/",
+      "state": "deferred",
+      "status": "browser-security-warning",
+      "evidence_url": "https://blogs.rufox.ru/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::motot.net::motot.net",
+      "url": "https://www.motot.net/",
+      "state": "deferred",
+      "status": "automation-tool-failure",
+      "evidence_url": "https://www.motot.net/"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::mwmbl.org::mwmbl.org",
+      "url": "https://mwmbl.org/",
+      "state": "deferred",
+      "status": "deferred-agent-decision",
+      "evidence_url": "https://mwmbl.org/terms"
+    },
+    {
+      "source_key": "supplemental-free-2026-11-16.csv::alternativeto.net::alternativeto.net",
+      "url": "https://alternativeto.net/",
+      "state": "deferred",
+      "status": "eligibility-not-established",
+      "evidence_url": "https://alternativeto.net/faq/#why-wasn-t-my-software-app-approved"
+    }
+  ],
+  "new_submissions": 0,
+  "receipt_count": 0,
+  "push_status": "pending"
+}

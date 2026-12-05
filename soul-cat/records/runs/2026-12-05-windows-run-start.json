@@ -5,7 +5,7 @@
   "target": "https://pettenderly.com/",
   "branch": "report-2026-11-17",
   "start_head": "9eacb22727c80d148b230d182b7cd285f871c73e",
-  "synced_head": "9eacb22727c80d148b230d182b7cd285f871c73e",
+  "synced_head": "97580a5efd7048b27874e159f88f44eec2d052f7",
   "active_csv": "supplemental-free-2026-11-16.csv",
   "previous_daily": "2026-12-04.md",
   "previous_day_new": 0,
@@ -549,5 +549,8 @@
   ],
   "new_submissions": 0,
   "receipt_count": 0,
-  "push_status": "pending"
+  "push_status": "pushed_verified; remote branch ref and PR #1 head matched 97580a5efd7048b27874e159f88f44eec2d052f7 before this status-only follow-up commit",
+  "github_pr": "https://github.com/cuilinhao/pet-blacklink/pull/1",
+  "github_pr_state": "open",
+  "github_pr_head_sha_at_verification": "97580a5efd7048b27874e159f88f44eec2d052f7"
 }

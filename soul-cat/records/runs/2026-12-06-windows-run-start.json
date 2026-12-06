@@ -32,7 +32,9 @@
   "next_cursor": "Standard: EXHAUSTED (coverage only; daily goal unmet). Retry-deferred: supplemental-free-2026-11-16.csv::hao.logosc.cn::logosc.cn; known certificate warning, do not bypass.",
   "new_submissions": 0,
   "receipt_count": 0,
-  "push_status": "pending",
+  "push_status": "Data commit eae397c298401026e5079bc77083dd0fb7b776ed pushed; git ls-remote matched it and PR #1 API reported the same head SHA. This verification update is being recorded in a follow-up commit.",
   "github_pr": "https://github.com/cuilinhao/pet-blacklink/pull/1",
-  "github_pr_state": "open"
+  "github_pr_state": "open",
+  "synced_head": "eae397c298401026e5079bc77083dd0fb7b776ed",
+  "github_pr_head_sha_at_verification": "eae397c298401026e5079bc77083dd0fb7b776ed"
 }
